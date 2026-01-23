@@ -8637,7 +8637,6 @@ var InternalEventHandler = class {
     event.server.runClientCleanups(event.connection.id);
   }
   async handleEvent(event) {
-    console.log(`EVENT`, event.eventType);
     switch (event.eventType) {
       case "CLIENT_MESSAGE" /* CLIENT_MESSAGE */:
         await this.handleClientMessageEvent(event);

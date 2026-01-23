@@ -82,7 +82,6 @@ export class InternalEventHandler {
   }
 
   async handleEvent(event: AnyServerEvent) {
-    console.log(`EVENT`, event.eventType);
     switch (event.eventType) {
       case EServerEvent.CLIENT_MESSAGE:
         await this.handleClientMessageEvent(event);
